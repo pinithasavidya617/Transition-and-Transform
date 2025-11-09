@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu</title>
+    <link
+        rel="stylesheet"
+         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: aliceblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            padding: 20px;
+
+        }
+        
+        .navigation-card{
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);            
+        }
+
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+            
+        .res-list{
+            display: flex;
+            flex-direction: column;
+            list-style: none;
+            gap: 8px;
+        }
+
+        .nav-item{
+            display: flex;
+            align-items: center;
+            padding: 14px 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            background-color: #f3f6f9;
+        }
+
+        .nav-text{
+            flex: 1;
+            font-size: 16px;
+            color: #475569;
+            font-weight: 400;
+            transition: all 0.3s ease;
+        }
+        
+         .nav-icon {
+            font-size: 20px;
+            margin-right: 12px;
+            color: #343a43;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item:hover{
+            border-left:4px inset rgb(70, 167, 219) ;
+            background: rgb(182, 222, 243);
+            transform: scale(1.1);
+            box-shadow: 0 4px 12px rgba(66,153,225,0.3);            
+        }
+
+        .nav-item:hover .nav-icon{
+            color: rgb(24, 140, 202);
+        }
+        .nav-item.active{
+            background: rgb(24, 140, 202);
+            color: white;
+        }
+        .nav-item.active .nav-icon,
+        .nav-item.active .nav-text {
+            color: white;
+        }
+        .nav-item.active:hover{
+            transform: scale(1.1);
+            box-shadow: 0 4px 12px rgba(66,153,225,0.3);
+        }
+        .nav-badge{
+            background: #e63936;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 16px;
+            font-size: 12px;
+            font-weight: bold;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .hint {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 11px;
+            color: #666;
+        }
+  
+    </style>
+</head>
+<body>
+    <div class="navigation-card">
+        <h2>Website Navigation</h2>
+        <ul class="res-list">
+            <li class="nav-item active">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-text">Home</span>
+            </li>
+            <li class="nav-item">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-text">Profile</span>
+            </li>
+            <li class="nav-item">
+                <i class="fas fa-bell nav-icon"></i>
+                <span class="nav-text">Notifications</span>
+                <span class="nav-badge">3</span>
+            </li>
+            <li class="nav-item">
+                <i class="fas fa-envelope nav-icon"></i>
+                <span class="nav-text">Messages</span>
+                <span class="nav-badge">12</span>
+            </li>
+            <li class="nav-item">
+                <i class="fas fa-cog nav-icon"></i>
+                <span class="nav-text">Settings</span>
+            </li>
+            <li class="nav-item">
+                <i class="fas fa-sign-out-alt nav-icon"></i>
+                <span class="nav-text">Logout</span>
+            </li>
+        </ul>
+
+        <p class="hint">Hover over menu items to see transition</p>
+    </div>
+    
+</body>
+</html>
